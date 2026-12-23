@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="Felipe de Almeida. Infraestrutura, redes e automação.">
+<rect x="0.5" y="0.5" width="959" height="239" rx="10" fill="#111a26" stroke="#2c3b4e"/>
+<g font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif">
+<text x="40" y="116" font-size="46" font-weight="700" fill="#eaf0f6">Felipe de Almeida</text>
+<text x="41" y="156" font-size="23" fill="#a3b3c4">Infraestrutura, redes e automação</text>
+<path d="M642 80H667M661 74l6 6l-6 6" fill="none" stroke="#4fd1c0" stroke-width="2"/>
+<rect x="532" y="56" width="108" height="48" rx="6" fill="#1a2636" stroke="#2c3b4e"/><text x="586" y="87" font-size="19" text-anchor="middle" fill="#eaf0f6">NetBox</text>
+<path d="M782 80H807M801 74l6 6l-6 6" fill="none" stroke="#4fd1c0" stroke-width="2"/>
+<rect x="672" y="56" width="108" height="48" rx="6" fill="#1a2636" stroke="#2c3b4e"/><text x="726" y="87" font-size="19" text-anchor="middle" fill="#eaf0f6">Zabbix</text>
+<rect x="812" y="56" width="108" height="48" rx="6" fill="#1a2636" stroke="#2c3b4e"/><text x="866" y="87" font-size="19" text-anchor="middle" fill="#eaf0f6">GLPI</text>
+<path d="M642 160H667M661 154l6 6l-6 6" fill="none" stroke="#4fd1c0" stroke-width="2"/>
+<rect x="532" y="136" width="108" height="48" rx="6" fill="#1a2636" stroke="#2c3b4e"/><text x="586" y="167" font-size="19" text-anchor="middle" fill="#eaf0f6">n8n</text>
+<path d="M782 160H807M801 154l6 6l-6 6" fill="none" stroke="#4fd1c0" stroke-width="2"/>
+<rect x="672" y="136" width="108" height="48" rx="6" fill="#1a2636" stroke="#2c3b4e"/><text x="726" y="167" font-size="19" text-anchor="middle" fill="#eaf0f6">Postgres</text>
+<rect x="812" y="136" width="108" height="48" rx="6" fill="#1a2636" stroke="#2c3b4e"/><text x="866" y="167" font-size="19" text-anchor="middle" fill="#eaf0f6">Grafana</text>
+</g>
+</svg>
